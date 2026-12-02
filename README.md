@@ -444,7 +444,7 @@ DSA grind, ML study sessions, or system design prep — I'm in. Let's learn in p
 | 💼 **LinkedIn** | [linkedin.com/in/rishisivakesh](https://linkedin.com/in/rishisivakesh) |
 | 🐙 **GitHub** | [github.com/rishilrsk](https://github.com/rishilrsk) |
 | 🧩 **LeetCode** | [leetcode.com/rishisivakesh](https://leetcode.com/rishisivakesh) |
-| 📄 **Resume** | [View Resume →](https://drive.google.com/file/d/1fSggBhNLyF8rXd3LXSRn9b2EsA5qPuuE/view?usp=sharing) |
+| 📄 **Resume** | [View Resume →](https://drive.google.com/file/d/1iVHdl7XgeWN663EjgArF3YAcI9bWK5Bx/view?usp=sharing) |
 
 <br/>
 
